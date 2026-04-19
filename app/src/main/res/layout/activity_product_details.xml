@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECECEC">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/backBtn"
+            android:text="&lt; Product Details&#8230;"
+            android:textSize="20sp"
+            android:textColor="#3F51B5"
+            android:layout_margin="10dp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/detailImage"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/logo"/>
+
+        <!-- Product Name -->
+        <TextView
+            android:id="@+id/detailName"
+            android:text="Silver Leafy Neck Charm"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Description -->
+        <TextView
+            android:id="@+id/detailDesc"
+            android:text="A timeless piece that pairs beautifully with both modern and traditional outfits."
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:textSize="13sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Details -->
+        <TextView
+            android:text="Metal Type : Silver"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="Size : Free Size"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Price -->
+        <TextView
+            android:id="@+id/detailPrice"
+            android:text="Rs.1500"
+            android:textColor="#3F51B5"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_margin="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Rating -->
+        <TextView
+            android:text="⭐⭐⭐⭐☆ (4.8)"
+            android:layout_marginStart="10dp"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Wishlist + Add To Cart -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_margin="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/wishlistBtn"
+                android:src="@drawable/logo"
+                android:layout_width="40dp"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/addCartBtn"
+                android:text="Add to Cart"
+                android:backgroundTint="#5B55C6"
+                android:textColor="#FFFFFF"
+                android:layout_marginStart="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="45dp"/>
+        </LinearLayout>
+
+        <!-- Similar Products -->
+        <TextView
+            android:text="Similar Products&#8230;"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_margin="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/similarRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:padding="10dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

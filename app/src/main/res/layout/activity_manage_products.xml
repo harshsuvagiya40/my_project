@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECECEC"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Top Bar -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/backBtn"
+                android:text="@string/manage_products_back"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#3F51B5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentStart="true"
+                android:ellipsize="end"
+                android:singleLine="true"/>
+
+            <TextView
+                android:id="@+id/logoutBtn"
+                android:text="@string/logout"
+                android:textColor="#3F51B5"
+                android:layout_alignParentEnd="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"/>
+        </RelativeLayout>
+
+
+        <!-- Add Category -->
+        <TextView
+            android:text="@string/add_category"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#5B55C6"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/categoryInput"
+            android:hint="@string/rings"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="10dp"
+            android:inputType="text"/>
+
+        <Button
+            android:id="@+id/addCategoryBtn"
+            android:text="@string/add_category"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#5B55C6"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"/>
+
+
+        <!-- Add Product -->
+        <TextView
+            android:text="@string/add_product"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#5B55C6"
+            android:layout_marginTop="25dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Spinner
+            android:id="@+id/categorySpinner"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/edittext_bg"/>
+
+        <EditText
+            android:id="@+id/productName"
+            android:hint="@string/twisted_ring_silver"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="10dp"
+            android:inputType="text"/>
+
+        <EditText
+            android:id="@+id/productPrice"
+            android:hint="@string/rs_765"
+            android:inputType="number"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginTop="10dp"/>
+
+        <Button
+            android:id="@+id/uploadImageBtn"
+            android:text="@string/upload_image"
+            android:backgroundTint="#DDDDDD"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"/>
+
+        <Button
+            android:id="@+id/addProductBtn"
+            android:text="@string/add_product"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#5B55C6"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"/>
+
+        <!-- Added Products List Section -->
+        <TextView
+            android:text="Added Products"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#5B55C6"
+            android:layout_marginTop="25dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/adminProductRecycler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:nestedScrollingEnabled="false"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECECEC"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Header -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/logo"
+                android:contentDescription="@string/app_name"/>
+
+            <TextView
+                android:text="@string/welcome_back"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#3F51B5"
+                android:layout_alignParentEnd="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+
+        <!-- Email -->
+        <TextView
+            android:text="@string/email_label"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/loginEmail"
+            android:hint="@string/email_hint"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:autofillHints="emailAddress"
+            android:inputType="textEmailAddress"/>
+
+        <!-- Password -->
+        <TextView
+            android:text="@string/password_label"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <EditText
+            android:id="@+id/loginPassword"
+            android:hint="@string/password_hint"
+            android:inputType="textPassword"
+            android:background="@drawable/edittext_bg"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:autofillHints="password"/>
+
+        <!-- Login Button + Forgot -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="2">
+
+            <Button
+                android:id="@+id/loginBtn"
+                android:text="@string/login"
+                android:backgroundTint="#5B55C6"
+                android:textColor="#FFFFFF"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="45dp"/>
+
+            <TextView
+                android:id="@+id/forgotPassword"
+                android:text="@string/forgot_password_q"
+                android:textColor="#3F51B5"
+                android:gravity="center"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="45dp"/>
+
+        </LinearLayout>
+
+        <!-- OTP -->
+        <TextView
+            android:text="@string/otp_verification"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/otp1"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:gravity="center"
+                android:inputType="number"
+                android:background="@drawable/edittext_bg"
+                android:autofillHints="smsOTPCode"/>
+
+            <EditText
+                android:id="@+id/otp2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:inputType="number"
+                android:background="@drawable/edittext_bg"
+                android:autofillHints="smsOTPCode"/>
+
+            <EditText
+                android:id="@+id/otp3"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:inputType="number"
+                android:background="@drawable/edittext_bg"
+                android:autofillHints="smsOTPCode"/>
+
+            <EditText
+                android:id="@+id/otp4"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="10dp"
+                android:gravity="center"
+                android:inputType="number"
+                android:background="@drawable/edittext_bg"
+                android:autofillHints="smsOTPCode"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/resendOtp"
+            android:text="@string/resend_otp"
+            android:textColor="#3F51B5"
+            android:layout_marginTop="10dp"
+            android:gravity="end"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- OR -->
+        <TextView
+            android:text="@string/or_divider"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Create Account -->
+        <Button
+            android:id="@+id/createAccount"
+            android:text="@string/create_account"
+            android:backgroundTint="#5B55C6"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"/>
+
+        <!-- Admin Login Link -->
+        <TextView
+            android:id="@+id/adminLoginLink"
+            android:text="@string/admin_login"
+            android:textColor="#3F51B5"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="10dp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</ScrollView>

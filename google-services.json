@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "442170730037",
+    "project_id": "shinedb-927c4",
+    "storage_bucket": "shinedb-927c4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:442170730037:android:22c97f210446dd8473337c",
+        "android_client_info": {
+          "package_name": "com.example.shine_apps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhSbe4h8IJOrVinXj6b7eoW004BI8WrEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

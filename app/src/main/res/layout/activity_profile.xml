@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ECECEC">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:text="@string/profile_back"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:layout_margin="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <ScrollView
+        android:layout_below="@id/title"
+        android:layout_above="@id/bottomMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- Profile Card -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:background="#FFFFFF"
+                android:padding="20dp"
+                android:gravity="center"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/profileImage"
+                    android:src="@drawable/ic_profile"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="@string/profile_name_kriti"/>
+
+                <TextView
+                    android:id="@+id/profileName"
+                    android:text="@string/profile_name_kriti"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="#3F51B5"
+                    android:layout_marginTop="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/profileEmail"
+                    android:text="@string/profile_email_kriti"
+                    android:textSize="13sp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+            </LinearLayout>
+
+            <!-- Name -->
+            <TextView
+                android:id="@+id/nameLabel"
+                android:text="@string/name_label"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/nameEdit"
+                android:text="@string/profile_name_kriti"
+                android:background="@drawable/edittext_bg"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:autofillHints="name"
+                android:inputType="textPersonName"
+                android:labelFor="@id/nameLabel"/>
+
+            <!-- Email -->
+            <TextView
+                android:id="@+id/emailLabel"
+                android:text="@string/email_label"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/emailEdit"
+                android:text="@string/profile_email_kriti"
+                android:background="@drawable/edittext_bg"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"
+                android:autofillHints="emailAddress"
+                android:inputType="textEmailAddress"
+                android:labelFor="@id/emailLabel"/>
+
+            <!-- Address -->
+            <TextView
+                android:id="@+id/addressLabel"
+                android:text="@string/address_label"
+                android:textStyle="bold"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <EditText
+                android:id="@+id/addressEdit"
+                android:text="@string/profile_address_kriti"
+                android:background="@drawable/edittext_bg"
+                android:minLines="3"
+                android:padding="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:autofillHints="postalAddress"
+                android:inputType="textPostalAddress"
+                android:labelFor="@id/addressLabel"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomMenu"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:menu="@menu/bottom_menu"/>
+
+</RelativeLayout>

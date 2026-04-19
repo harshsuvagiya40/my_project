@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="#ECECEC"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Top Bar -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/backBtn"
+            android:text="@string/total_views_back"
+            android:textSize="20sp"
+            android:textColor="#3F51B5"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/logoutBtn"
+            android:text="@string/logout"
+            android:textColor="#3F51B5"
+            android:layout_alignParentEnd="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+
+    <!-- Row 1 -->
+    <LinearLayout
+        android:layout_marginTop="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:baselineAligned="false"
+        android:weightSum="2">
+
+        <!-- Products -->
+        <LinearLayout
+            android:id="@+id/productsCard"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/view_card"
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="0dp"
+            android:layout_height="120dp">
+
+            <TextView
+                android:id="@+id/totalProducts"
+                android:text="@string/count_1024"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/total_products"
+                android:textColor="#777"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <!-- Orders -->
+        <LinearLayout
+            android:id="@+id/ordersCard"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:background="@drawable/view_card"
+            android:padding="20dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:layout_width="0dp"
+            android:layout_height="120dp">
+
+            <TextView
+                android:id="@+id/totalOrders"
+                android:text="@string/count_97"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:text="@string/total_orders"
+                android:textColor="#777"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- Users Card -->
+    <LinearLayout
+        android:id="@+id/usersCard"
+        android:layout_marginTop="20dp"
+        android:layout_gravity="center"
+        android:background="@drawable/view_card"
+        android:padding="25dp"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_width="200dp"
+        android:layout_height="120dp">
+
+        <TextView
+            android:id="@+id/totalUsers"
+            android:text="@string/count_197"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="@string/total_users"
+            android:textColor="#777"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>

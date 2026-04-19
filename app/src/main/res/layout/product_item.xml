@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp">
+
+    <!-- Product Card -->
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="8dp"
+        android:elevation="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Product Image -->
+        <ImageView
+            android:id="@+id/productImage"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/logo"
+            android:contentDescription="@string/twisted_ring"/>
+
+        <!-- Product Name -->
+        <TextView
+            android:id="@+id/productName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/twisted_ring"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="5dp"/>
+
+        <!-- Product Price -->
+        <TextView
+            android:id="@+id/productPrice"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rs_1500"
+            android:textColor="#3F51B5"
+            android:textSize="13sp"/>
+
+        <!-- Rating -->
+        <TextView
+            android:id="@+id/productRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/rating_sample"
+            android:textSize="12sp"/>
+
+        <!-- View + Wishlist -->
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/viewBtn"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/view"
+                android:textStyle="bold"
+                android:textColor="#3F51B5"
+                android:drawablePadding="4dp"/>
+
+            <ImageView
+                android:id="@+id/wishlistIcon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:src="@drawable/ic_wishlist"
+                android:contentDescription="@string/wishlist"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Out Of Stock Badge -->
+    <TextView
+        android:id="@+id/outStock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/out_of_stock"
+        android:textSize="11sp"
+        android:textColor="#000"
+        android:background="#FFFFFF"
+        android:padding="3dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="6dp"
+        android:visibility="gone"/>
+
+</FrameLayout>
